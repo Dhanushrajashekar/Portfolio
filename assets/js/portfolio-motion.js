@@ -87,7 +87,7 @@
         entry.target.classList.add('is-revealed');
         revealObserver?.unobserve(entry.target);
       });
-    }, { threshold: 0.06, rootMargin: '0px 0px 0px 0px' });
+    }, { threshold: 0.06, rootMargin: '0px 0px 20% 0px' });
     revealItems.forEach(el => {
       const rect = el.getBoundingClientRect();
       if (el.classList.contains('is-revealed') || rect.top < window.innerHeight * .85) {
@@ -139,7 +139,20 @@
     menu.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
     nav?.classList.toggle('is-open', open);
   });
-  links.forEach(link => link.addEventListener('click', () => closeMenu(false)));
+  document.querySelectorAll('a[href^="#"]').forEach(link => link.addEventListener('click', () => {
+    // Start revealing the destination before a long smooth-scroll jump reaches it.
+    const destination = document.getElementById(link.hash.slice(1));
+    if (motion && destination) {
+      const top = destination.getBoundingClientRect().top;
+      revealItems.forEach(el => {
+        if (destination.contains(el) && el.getBoundingClientRect().top - top < window.innerHeight * 1.15) {
+          el.classList.add('is-revealed');
+          revealObserver?.unobserve(el);
+        }
+      });
+    }
+    closeMenu(false);
+  }));
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape' && menu?.getAttribute('aria-expanded') === 'true') closeMenu(true);
   });
