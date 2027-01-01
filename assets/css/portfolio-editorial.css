@@ -214,7 +214,7 @@ section[id] { border-bottom:1px solid var(--line); }
 .motion-enabled .hero-photo-wrap::before { animation:outline-in .75s .46s var(--ease) both; }
 .motion-enabled .hero-photo-wrap figcaption,.motion-enabled .hero-bottom { animation:rise-in .7s .5s var(--ease) both; }
 .motion-enabled .avail-dot { animation:gentle-pulse 2.8s 1s ease-out infinite; }
-.motion-enabled .reveal-pending { opacity:0; transform:translateY(24px); transition:opacity .65s var(--ease),transform .7s var(--ease); transition-delay:var(--reveal-delay,0ms); }
+.motion-enabled .reveal-pending { opacity:.2; transform:translateY(20px); transition:opacity .55s var(--ease),transform .65s var(--ease); transition-delay:var(--reveal-delay,0ms); }
 .motion-enabled .reveal-pending.is-revealed,.motion-enabled .reveal-pending:focus-within { opacity:1; transform:translateY(0); }
 .motion-enabled .timeline-item.reveal-pending .timeline-marker { transform:scale(.4); transition:transform .55s .12s var(--ease),background .4s; }
 .motion-enabled .timeline-item.is-revealed .timeline-marker { transform:scale(1); background:var(--green); }
