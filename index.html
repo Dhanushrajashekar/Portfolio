@@ -6,94 +6,75 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Java software engineer with 3+ years of experience in Spring Boot, Kafka, Redis, REST APIs and core banking operations. MSc Advanced Computer Science; AWS and Salesforce certified." />
   <link rel="stylesheet" href="assets/css/fontawesome-all.min.css" />
-  <link rel="stylesheet" href="assets/css/portfolio.css?v=20270101-java" />
+  <link rel="stylesheet" href="assets/css/portfolio-editorial.css?v=20270101-editorial" />
 </head>
 <body>
 
-  <!-- Sidebar -->
-  <section id="sidebar">
-    <div class="inner">
-      <div class="sidebar-avatar">DR</div>
-      <div>
-        <p class="sidebar-name">Dhanush Rajashekar</p>
-        <p class="sidebar-role">Java Software Engineer</p>
-      </div>
-      <div class="avail-badge"><span class="avail-dot"></span> Open to opportunities</div>
-      <div class="sidebar-divider"></div>
-      <nav>
+  <a href="#intro" class="skip-link">Skip to main content</a>
+  <header id="sidebar">
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="header-inner">
+      <a class="brand" href="#intro" aria-label="Dhanush Rajashekar, home">
+        <span class="brand-mark" aria-hidden="true">dr.</span>
+        <span class="brand-name">Dhanush<br/>Rajashekar</span>
+      </a>
+      <button type="button" class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+      <nav id="site-nav" aria-label="Main navigation">
         <ul>
-          <li><a href="#intro"><i class="fa fa-home"></i> Home</a></li>
-          <li><a href="#experience"><i class="fa fa-briefcase"></i> Experience</a></li>
-          <li><a href="#projects"><i class="fa fa-code"></i> Projects</a></li>
-          <li><a href="#education"><i class="fa fa-graduation-cap"></i> Education</a></li>
-          <li><a href="#skills"><i class="fa fa-tools"></i> Skills</a></li>
-          <li><a href="#certifications"><i class="fa fa-certificate"></i> Certifications</a></li>
-          <li><a href="#contact"><i class="fa fa-envelope"></i> Contact</a></li>
+          <li><a href="#intro">Home</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
-      <div class="sidebar-footer">
-        Glasgow, UK<br />Preferred location: Bengaluru, India
-      </div>
+      <button type="button" class="motion-toggle" aria-pressed="true" title="Toggle portfolio animations"><span class="motion-dot" aria-hidden="true"></span><span class="motion-label">Motion on</span></button>
     </div>
-  </section>
+  </header>
 
-  <!-- Wrapper -->
-  <div id="wrapper">
+  <!-- Main -->
+  <main id="wrapper">
 
-    <!-- Hero -->
-    <section id="intro">
-      <div class="inner">
+    <section id="intro" aria-labelledby="hero-title">
+      <div class="inner hero-inner">
         <div class="hero-grid">
-
-          <!-- Left: text -->
-          <div class="hero-text fade-up">
-            <span class="hero-eyebrow">Java · Spring Boot · Payments &amp; Banking</span>
-            <h1>Dhanush Rajashekar</h1>
-            <p class="hero-subtitle">Java Software Engineer &middot; MSc Advanced Computer Science</p>
-            <p class="hero-bio">
-              Software engineer with 3+ years of experience building Java and Spring Boot applications, REST APIs and event-driven integrations across enterprise and healthcare platforms. Currently working in core banking operations at Barclays UK, bringing experience in payment integrity, SQL reconciliation and production diagnosis. AWS certified and holder of both Salesforce Platform Administrator certifications.
-            </p>
-
-            <div class="hero-stats" aria-label="Career highlights">
-              <div class="stat-item"><span class="stat-num">3+</span><span class="stat-label">Years engineering</span></div>
-              <div class="stat-item"><span class="stat-num">10,000+</span><span class="stat-label">Enterprise users served</span></div>
-              <div class="stat-item"><span class="stat-num">85%</span><span class="stat-label">Test coverage*</span></div>
+          <div class="hero-text">
+            <div class="hero-eyebrow hero-enter"><span class="avail-dot"></span> Open to opportunities</div>
+            <h1 id="hero-title"><span class="hero-line"><span>Dhanush</span></span><span class="hero-line surname"><span>Rajashekar<span class="name-period">.</span></span></span></h1>
+            <p class="hero-subtitle hero-enter">Java Software Engineer</p>
+            <p class="hero-bio hero-enter">I build Java and Spring Boot applications, REST APIs and event-driven integrations for enterprise and healthcare systems. I bring 3+ years of software engineering experience and core banking experience at Barclays UK, with an MSc in Advanced Computer Science.</p>
+            <div class="hero-actions hero-enter">
+              <a href="#projects" class="btn btn-primary">Explore my work <span aria-hidden="true">↗</span></a>
+              <a href="assets/cv/Dhanush-Rajashekar-Java-CV.pdf" download="Dhanush-Rajashekar-CV.pdf" class="btn btn-ghost">Download CV <i class="fa fa-download" aria-hidden="true"></i></a>
             </div>
-            <p class="stat-note">*Migrated modules at Sonata Software</p>
-            <div class="hero-actions">
-              <a href="#projects" class="btn btn-primary">Explore Projects</a>
-              <a href="#contact" class="btn btn-outline">Get In Touch</a>
-              <a href="assets/cv/Dhanush-Rajashekar-Java-CV.pdf" download="Dhanush-Rajashekar-CV.pdf" class="btn btn-ghost">
-                <i class="fa fa-download"></i> Download CV
-              </a>
-            </div>
-
-            <div class="social-links">
-              <a href="https://www.linkedin.com/in/dhanushrajashekar/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">
-                <i class="fab fa-linkedin-in"></i>
-              </a>
-              <a href="https://github.com/dhanushrajashekar" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub">
-                <i class="fab fa-github"></i>
-              </a>
-              <a href="mailto:dhanushrajashekar@outlook.com" title="Email" aria-label="Email">
-                <i class="fa fa-envelope"></i>
-              </a>
-            </div>
-
-            <div class="tech-stack">
-              <span class="stack-label">Core stack</span>
-              <div class="tech-tags"><span>Java</span><span>Spring Boot</span><span>REST APIs</span><span>Apache Kafka</span><span>Redis</span><span>SQL</span><span>AWS</span><span>JUnit</span></div>
+            <div class="social-links hero-enter">
+              <a href="https://www.linkedin.com/in/dhanushrajashekar/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+              <a href="https://github.com/dhanushrajashekar" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+              <a href="mailto:dhanushrajashekar@outlook.com" aria-label="Email"><i class="fa fa-envelope" aria-hidden="true"></i></a>
+              <a class="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
             </div>
           </div>
-
-          <!-- Right: photo -->
-          <div class="hero-photo-wrap fade-up" style="animation-delay:0.15s">
+          <figure class="hero-photo-wrap">
             <div class="hero-photo-frame">
-              <img src="images/profile.jpg" alt="Dhanush Rajashekar" class="hero-photo" />
+              <img src="images/profile.jpg" alt="Dhanush Rajashekar" class="hero-photo" fetchpriority="high" width="896" height="804"/>
             </div>
-          </div>
-
+            <figcaption><span>Glasgow, UK</span><span>Preferred: Bengaluru, India</span></figcaption>
+          </figure>
         </div>
+        <div class="hero-bottom">
+          <div class="hero-stats" aria-label="Career highlights">
+            <div class="stat-item"><span class="stat-num" data-value="3" data-suffix="+">3+</span><span class="stat-label">Years engineering</span></div>
+            <div class="stat-item"><span class="stat-num" data-value="10000" data-suffix="+">10,000+</span><span class="stat-label">Enterprise users served</span></div>
+            <div class="stat-item"><span class="stat-num" data-value="85" data-suffix="%">85%</span><span class="stat-label">Test coverage in migrated modules at Sonata</span></div>
+          </div>
+          <div class="tech-stack">
+            <span class="stack-label">Core stack</span>
+            <div class="tech-tags"><span>Java</span><span>Spring Boot</span><span>REST APIs</span><span>Apache Kafka</span><span>Redis</span><span>SQL</span><span>AWS</span><span>JUnit</span></div>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#experience"><span class="scroll-arrow" aria-hidden="true">↓</span> Scroll to explore</a>
       </div>
     </section>
 
@@ -105,7 +86,7 @@
           <p class="section-subtitle">Java engineering, application integrations and core banking</p>
         </div>
 
-        <div class="timeline">
+        <div class="timeline"><div class="timeline-progress" aria-hidden="true"></div>
 
           <!-- Barclays -->
           <div class="timeline-item fade-up">
@@ -186,15 +167,8 @@
 
           <!-- Expense Splitter -->
           <div class="project-card featured fade-up">
-            <div class="proj-visual pv-green">
-              <div class="pv-mock">
-                <div class="pv-bar"><span></span><span></span><span></span></div>
-                <div class="pv-row pv-wide"></div>
-                <div class="pv-row pv-medium"></div>
-                <div class="pv-row pv-short"></div>
-                <div class="pv-row pv-medium"></div>
-              </div>
-              <i class="fa fa-receipt pv-icon"></i>
+            <div class="proj-visual pv-green" aria-label="Expense Splitter workflow: expenses, split, settle">
+              <div class="project-illustration"><i class="fa fa-receipt" aria-hidden="true"></i><div class="flow-graphic"><span>Expenses</span><b aria-hidden="true">→</b><span>Split</span><b aria-hidden="true">→</b><span>Settle</span></div></div>
             </div>
             <span class="proj-badge">Java / Spring Boot</span>
             <h3>Expense Splitter</h3>
@@ -211,15 +185,8 @@
 
           <!-- Issue Tracker -->
           <div class="project-card featured fade-up">
-            <div class="proj-visual pv-slate">
-              <div class="pv-mock">
-                <div class="pv-bar"><span></span><span></span><span></span></div>
-                <div class="pv-row pv-wide"></div>
-                <div class="pv-row pv-short"></div>
-                <div class="pv-row pv-wide"></div>
-                <div class="pv-row pv-medium"></div>
-              </div>
-              <i class="fa fa-tasks pv-icon"></i>
+            <div class="proj-visual pv-slate" aria-label="Issue Tracker workflow: open, in progress, resolved">
+              <div class="project-illustration"><i class="fa fa-tasks" aria-hidden="true"></i><div class="flow-graphic"><span>Open</span><b aria-hidden="true">→</b><span>In progress</span><b aria-hidden="true">→</b><span>Resolved</span></div></div>
             </div>
             <span class="proj-badge">Java / Spring Boot</span>
             <h3>Issue Tracker</h3>
@@ -236,7 +203,7 @@
 
           <!-- Plant Disease -->
           <div class="project-card fade-up">
-            <div class="proj-visual pv-amber"><i class="fa fa-leaf pv-icon-lg"></i></div>
+            <div class="proj-visual pv-amber"><i class="fa fa-leaf pv-icon-lg" aria-hidden="true"></i></div>
             <h3>Plant Disease Detection</h3>
             <p>ML project focused on detecting plant diseases from leaf images, with edge devices in mind. Tested ResNet18, MobileViT and GhostNetV2 across 38 disease classes on a dataset of 47,000+ images and compared how each held up. There's a live demo on Hugging Face Spaces if you want to try it.</p>
             <div class="proj-tags">
@@ -250,7 +217,7 @@
 
           <!-- Fitness Tracker -->
           <div class="project-card fade-up">
-            <div class="proj-visual pv-rose"><i class="fa fa-heartbeat pv-icon-lg"></i></div>
+            <div class="proj-visual pv-rose"><i class="fa fa-heartbeat pv-icon-lg" aria-hidden="true"></i></div>
             <h3>Fitness Tracker — Android</h3>
             <p>Android weight-loss app built in Kotlin with Jetpack Compose. Step tracking runs automatically via the pedometer, calories get logged manually, and reminders go out for meals and inactivity. The whole thing was designed around Fogg's behaviour change model, so the nudges feel natural rather than intrusive.</p>
             <div class="proj-tags">
@@ -263,7 +230,7 @@
 
           <!-- Voice Email -->
           <div class="project-card fade-up">
-            <div class="proj-visual pv-lavender"><i class="fa fa-microphone-alt pv-icon-lg"></i></div>
+            <div class="proj-visual pv-lavender"><i class="fa fa-microphone-alt pv-icon-lg" aria-hidden="true"></i></div>
             <h3>Voice-Based Email for Visually Impaired</h3>
             <p>Email client that works entirely by voice. You can compose, send and read emails without touching a screen, using Google Speech API for input and text-to-speech to read messages back. Login is handled through face recognition. Turned this into a research paper in my final year.</p>
             <div class="proj-tags">
@@ -276,7 +243,7 @@
 
           <!-- Canteen -->
           <div class="project-card fade-up">
-            <div class="proj-visual pv-warm"><i class="fa fa-utensils pv-icon-lg"></i></div>
+            <div class="proj-visual pv-warm"><i class="fa fa-utensils pv-icon-lg" aria-hidden="true"></i></div>
             <h3>Global Canteen</h3>
             <p>Cashless ordering system for the campus canteen. Students browse the menu, place an order, pay digitally and track it in real time. Built this in third year to put what we'd been learning in databases and web dev to actual use.</p>
             <div class="proj-tags">
@@ -437,35 +404,13 @@
       </div>
     </section>
 
-  </div>
+  </main>
 
   <!-- Footer -->
   <footer id="footer">
-    <p>&copy; 2027 Dhanush Rajashekar &middot; All rights reserved</p>
+    <div class="footer-inner"><p>© 2027 Dhanush Rajashekar</p><a href="#intro">Back to top <span aria-hidden="true">↑</span></a></div>
   </footer>
 
-  <script>
-    (function () {
-      const links = Array.from(document.querySelectorAll('#sidebar nav a'));
-      const sections = Array.from(document.querySelectorAll('#wrapper section[id]'));
-      function updateNav() {
-        const threshold = window.scrollY + Math.min(160, window.innerHeight * 0.25);
-        let active = sections[0];
-        for (const section of sections) {
-          if (section.getBoundingClientRect().top + window.scrollY <= threshold) active = section;
-        }
-        if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 4) active = sections[sections.length - 1];
-        links.forEach(link => {
-          const selected = link.hash === '#' + active.id;
-          link.classList.toggle('active', selected);
-          if (selected) link.setAttribute('aria-current', 'location');
-          else link.removeAttribute('aria-current');
-        });
-      }
-      window.addEventListener('scroll', updateNav, { passive: true });
-      window.addEventListener('resize', updateNav);
-      updateNav();
-    })();
-  </script>
+  <script src="assets/js/portfolio-motion.js?v=20270101-editorial" defer></script>
 </body>
 </html>
